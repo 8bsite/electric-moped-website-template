@@ -14,14 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The motion parts `motion-gate` (head: sets `data-8b-live` on `<html>` only with scroll-driven animation support and no reduced motion), `motion-kit` and `motion`, and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
-- Selectors the scripts use:
-  - `section-script:nav`: `.nav__menu` `.nav__close`
-  - `section-script:contact`: `.ct__form` `.ct__done` `.ct__error`
-  - `scene-script:details`: `.de__strips` `.de__cap` `.de__stage`
-  - `scene-script:routes`: `.ro__map` `.ro__route` `.ro__rider` `.ro__dot` `.ro__stop` `.ro__stage`
-  - `scene-script:reviews`: `.rv__grid`
-  - `scene-script:footer`: `.ft__mark` `.c`
+- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - `style="--len:N"` = characters in that display line, spaces included: `Hear the city,` is 14, `not the engine.` is 15, `Arco.` is 5.
 - The two headline lines in the first screen and the footer wordmark use style="--len:N" (their character count) to fit the width: change N whenever you change the words.
 - The models motion is written in CSS for exactly three models (the rows #mo-uno, #mo-nero, #mo-argento and three thumbnails), and the routes motion pairs five stops with five day dots; the map labels are placed by percentage to match the SVG circles, so move a stop and its label together.
@@ -37,7 +30,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 - Call us button in the nav, the phone link in the phone menu, the Still unsure? caption in the questions, the Call pill in the contact section and the footer phone link: now tel: link to the placeholder number; owner's target: your real phone number in tel: form (+44...) and the visible form.
 - Write pill in the contact section and the email in the footer: now mailto: link to the placeholder address; owner's target: your real sales or booking email.
 - Contact form (Book my ride): now action="#" with nothing sent; the script only checks name, phone and email and shows the thank-you line; owner's target: a form service endpoint (Formspree, Netlify Forms) or your booking system.
-- The form in `#contact` (fields `name`, `phone`, `email`, `model`, `day`) sends nothing; `section-script:contact` handles its submit in the page (read it before you connect a service). Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it and the script.
+- The form in `#contact` (fields `name`, `phone`, `email`, `model`, `day`) sends nothing. Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it.
 - The name Arco (any letter case); the favicon letter and colours in `<link rel="icon">`.
 - Photos (15, Unsplash: opening 1, models 3, workshop 1, details 3, service 2, faq 1, reviews 4, contact 1): `src`, no `srcset`/`sizes`, `width`/`height` to the ratio, `alt`, CREDITS.md.
 - `<title>`, meta description, og tags.

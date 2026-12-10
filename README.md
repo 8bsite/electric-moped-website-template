@@ -1,6 +1,6 @@
 # Free HTML electric moped website template with scroll animations and no libraries
 
-Electric moped website template: one free HTML file for a maker or dealer with three models, a buy or monthly choice, kerbside servicing and a test ride form. Pale grey panels, white pill cards and one red accent carry four pinned scroll sections, run by CSS with no JavaScript library. AGENTS.md is included for Claude Code, Cursor or Codex.
+Electric moped website template: a free single HTML page for a maker or dealer selling three models, outright or monthly, with kerbside servicing and a test ride booking form. Pale grey panels, white pill cards and one red accent frame four pinned scroll sections on CSS alone, no JavaScript library. Claude Code, Cursor or Codex can read the bundled AGENTS.md.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) ![one HTML file: no build](https://img.shields.io/badge/one%20HTML%20file-no%20build-orange) ![dependencies: none](https://img.shields.io/badge/dependencies-none-brightgreen)
 
@@ -27,7 +27,7 @@ Then fill in the angle brackets and give your agent this prompt:
 Read AGENTS.md, then edit index.html. Make this the site for <my brand: name, models with specs, range and prices, buy and monthly plan terms, warranty, servicing, licence rules, shop address, how people book a test ride>. Replace the models, plans, map rides and reviews first. Keep three models, five stops, the gate script in the head, the data-8b-section, data-8b-motion and data-8b-items attributes and the classes AGENTS.md lists; set each --len to its line's character count. Add no animation library. Never invent prices, specs, reviews or contacts; ask me.
 ```
 
-Replace the three models first: names, badges, descriptions, four specs each, prices and monthly prices, then the photos. Next come the two plans, the five rides on the map and the service steps. The models section is built for three models and the map pairs five stops with five day dots. Ask the owner for range, weight, warranty and licence rules. Vibe coding with Claude Code or Cursor suits it because every fact is plain text, and [a side-by-side of agents and builders](https://8b.com/templates/vibe-coding/) shows which tools edit it in place.
+Replace the three models first: names, badges, descriptions, four specs each, prices and monthly prices, then the photos. Next come the two plans, the five rides on the map and the service steps. The models section is built for three models and the map pairs five stops with five day dots. Ask the owner for range, weight, warranty and licence rules. Vibe coding in Claude Code or Cursor fits, as every fact is plain text, and [a side-by-side of agents and builders](https://8b.com/templates/vibe-coding/) shows which tools edit it in place.
 
 No agent? Click **[Use this template](https://github.com/new?template_name=electric-moped-website-template&template_owner=8bsite)**, edit `index.html` on GitHub and turn on **Settings > Pages**.
 
@@ -43,7 +43,7 @@ No agent? Click **[Use this template](https://github.com/new?template_name=elect
 - **Buy it, or ride it monthly.**: two plans side by side on a split panel with an "or" disc: own it or ride monthly. The heading rises and each plan's list slides in from the left.
 - **Service comes to your kerb.**: four service steps on one horizontal track: two text cards with chips and two photo cards (demo: kerbside servicing). Pinned: the four-step track slides sideways while the photos inside the cards shift a little faster than the cards that hold them.
 - **Before you ride.**: heading and a photo with a phone caption beside five questions as native details elements (demo: licence, winter range, flats, rain, theft). The heading rises and the photo opens from a round notch; the five questions are native details elements.
-- **Riders rate it 4.8 out of 5.**: six review cards with stars, a quote and a rider, dealt out from a pile in the middle of the grid. The six cards start as one tilted pile mid-grid and are dealt out to their places, each a little after the one before.
+- **Riders rate it 4.8 out of 5.**: six review cards with stars, a quote and a rider, dealt out from a pile in the middle of the grid. The six cards start as one tilted pile mid-grid and fan out across the grid one after another, each landing a beat after the last.
 - **Ride one this week.**: test ride form over a photo, with three pills for the shop address, phone and email. The photo opens from a round notch and the three contact pills slide in from the left.
 - **Footer**: footer: brand line, three link columns, a large Arco wordmark and a base line with the company line and the Design: 8B credit. The letters of the big wordmark spread from the middle to their places as the footer comes up.
 
@@ -64,17 +64,17 @@ No agent? Click **[Use this template](https://github.com/new?template_name=elect
 ## Questions
 
 **Does the test ride form send bookings?**  
-No. The script checks name, phone and a valid email, shows the thank-you line and disables the button, but sends nothing. Connect Formspree or Netlify Forms with the steps in AGENTS.md. Also edit the thank-you, which promises a text within the hour, and note that the Ride an Uno buttons do not preselect the Model field.
+No. On submit the script validates name, phone and email, thanks the visitor and locks the button, yet no booking leaves the page. Hook the form up to Formspree or Netlify Forms following AGENTS.md. Also rewrite the thank-you, which promises a text within the hour, and remember the Ride an Uno buttons leave the Model field unselected.
 
 **What does the page show in Firefox or with reduced motion?**  
-The finished layout with ordinary scrolling. Without CSS scroll-driven animations (Firefox today) or with reduced motion on, nothing pins: the models, close-ups and service steps stack, the battery shows full and the map shows the whole route. In Firefox the opening still plays its load-in; the header still hides on scroll and the hover fills still run.
+The finished layout with ordinary scrolling. Without CSS scroll-driven animations in the browser (Firefox today), or whenever the visitor's system asks for less motion, nothing pins: the models, close-ups and service steps stack, the battery shows full and the map shows the whole route. Firefox still plays the opening's load-in; the header hides on scroll and the hover fills work.
 
 **The demo is British. Can a dealer in another country use it?**  
 Yes, after a text pass. The demo is a Bristol brand: prices in pounds, a CBT certificate, a car licence rule, a UK phone format and a company line registered in England. Licence and insurance rules differ by country, so the owner supplies them; the agent must not guess them.
 
 ## Is it the right base?
 
-Pick this for one product family in a few models, with scroll motion that explains the battery, range and service. This build runs it on CSS with no animation library and no script from a CDN: about 30 KB of code gzipped in one file, against 86 KB and five extra requests for the GSAP version. For a single gadget or app, a [one-product launch page](https://8b.com/templates/hushkey/) fits better. The weak spot is length: four pinned sections each hold the screen for about two screens.
+Pick this for one product family in a few models, with scroll motion that explains the battery, range and service. Here the motion is plain CSS, with no animation library and nothing fetched from a CDN: roughly 30 KB of gzipped code in a single file, where the GSAP variant needs 86 KB plus five more requests. For a single gadget or app, a [one-product launch page](https://8b.com/templates/hushkey/) fits better. The weak spot is length: four pinned sections each hold the screen for about two screens.
 
 ## Before you publish
 
@@ -83,7 +83,7 @@ Pick this for one product family in a few models, with scroll motion that explai
 
 ## Tech
 
-No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 121 KB, no build step. Chrome and Edge 111+, Safari 16.2+, Firefox 113+ (it uses color-mix(), cascade layers, small/dynamic viewport units). Without scroll-driven animations (Firefox today) the scroll motion and the smooth wheel are off and each section shows its finished layout (a load-in or a loop may still play); with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
+No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 120 KB, no build step. Chrome and Edge 111+, Safari 16.2+, Firefox 121+ (it uses color-mix(), container query units, :has(), cascade layers, small/dynamic viewport units). Without scroll-driven animations (Firefox today) the scroll motion and the smooth wheel are off and each section shows its finished layout (a load-in or a loop may still play); with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
 
 A GSAP build of the same page is [`index.gsap.html`](index.gsap.html): GSAP 3.13.0, ScrollTrigger, SplitText, MotionPathPlugin, Lenis 1.3.27 from jsDelivr, 104 KB; its scroll motion also plays in Firefox. Use one of the two files.
 
