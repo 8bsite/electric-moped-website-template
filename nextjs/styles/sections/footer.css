@@ -1,0 +1,17 @@
+/* section:footer: from the HTML version's <style data-8b-part="section:footer"> block */
+@layer template.sections {
+#footer { padding: clamp(64px, 8vw, 120px) 0 28px; overflow: clip; }
+#footer .ft__grid { display: grid; grid-template-columns: 1.4fr repeat(3, 1fr); gap: 32px; padding-bottom: clamp(40px, 6vw, 88px); }
+#footer .ft__grid .m-text { color: var(--color-5); max-width: 32ch; margin-top: 14px; }
+#footer .ft__grid h2 { margin-bottom: 14px; color: var(--color-5); }
+#footer .ft__grid ul { display: grid; gap: 8px; font-size: 16px; font-weight: 500; }
+#footer .ft__mark { --ft-w: calc(100vw - 2 * var(--space-2)); display: block; font-size: min(36vw, calc(var(--ft-w) / (var(--len) * .5))); white-space: nowrap; line-height: .78; padding-bottom: .04em; }
+#footer .ft__mark span { color: var(--color-6); }
+#footer .ft__base { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-top: 24px; border-top: 1px solid var(--color-9); color: var(--color-5); }
+/* The wordmark's glyph boxes reach well past its short line box, over the link columns and the base: these stack above it, so the links take the pointer. */
+#footer .ft__grid, #footer .ft__base { position: relative; z-index: 1; }
+@media (max-width: 860px) {
+  #footer .ft__grid { grid-template-columns: 1fr 1fr; }
+  #footer .ft__brand { grid-column: 1 / -1; }
+}
+}

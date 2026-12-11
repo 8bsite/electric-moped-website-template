@@ -27,7 +27,7 @@ Then fill in the angle brackets and give your agent this prompt:
 Read AGENTS.md, then edit index.html. Make this the site for <my brand: name, models with specs, range and prices, buy and monthly plan terms, warranty, servicing, licence rules, shop address, how people book a test ride>. Replace the models, plans, map rides and reviews first. Keep three models, five stops, the gate script in the head, the data-8b-section, data-8b-motion and data-8b-items attributes and the classes AGENTS.md lists; set each --len to its line's character count. Add no animation library. Never invent prices, specs, reviews or contacts; ask me.
 ```
 
-Replace the three models first: names, badges, descriptions, four specs each, prices and monthly prices, then the photos. Next come the two plans, the five rides on the map and the service steps. The models section is built for three models and the map pairs five stops with five day dots. Ask the owner for range, weight, warranty and licence rules. Vibe coding in Claude Code or Cursor fits, as every fact is plain text, and [a side-by-side of agents and builders](https://8b.com/templates/vibe-coding/) shows which tools edit it in place.
+Replace the three models first: names, badges, descriptions, four specs each, prices and monthly prices, then the photos. Next come the two plans, the five rides on the map and the service steps. The models section is built for three models and the map pairs five stops with five day dots. Ask the owner for range, weight, warranty and licence rules. Vibe coding in Claude Code or Cursor fits, as every fact is plain text, and a side-by-side in the guide to [vibe coding templates](https://8b.com/templates/vibe-coding/) shows which agents and builders edit it in place.
 
 No agent? Click **[Use this template](https://github.com/new?template_name=electric-moped-website-template&template_owner=8bsite)**, edit `index.html` on GitHub and turn on **Settings > Pages**.
 
@@ -70,7 +70,7 @@ No. On submit the script validates name, phone and email, thanks the visitor and
 The finished layout with ordinary scrolling. Without CSS scroll-driven animations in the browser (Firefox today), or whenever the visitor's system asks for less motion, nothing pins: the models, close-ups and service steps stack, the battery shows full and the map shows the whole route. Firefox still plays the opening's load-in; the header hides on scroll and the hover fills work.
 
 **The demo is British. Can a dealer in another country use it?**  
-Yes, after a text pass. The demo is a Bristol brand: prices in pounds, a CBT certificate, a car licence rule, a UK phone format and a company line registered in England. Licence and insurance rules differ by country, so the owner supplies them; the agent must not guess them.
+Yes, after a text pass. The demo is a Bristol brand: prices in pounds, a CBT certificate, a car licence rule, a UK phone format and a company line registered in England. Licence and insurance rules differ by country, so the owner supplies them; the agent must not guess them.A nextjs folder in the repository turns it into a [Next.js landing page design](https://8b.com/templates/nextjs-landing-page/), one React component per section.
 
 ## Is it the right base?
 
@@ -80,6 +80,15 @@ Pick this for one product family in a few models, with scroll motion that explai
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, phone, form, email) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
 - The form sends nothing yet: connect it to Formspree or Netlify Forms, or remove it.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/electric-moped-website-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 

@@ -1,0 +1,16 @@
+/* scene:battery: from the HTML version's <style data-8b-part="scene:battery"> block */
+@layer template.scenes {
+[data-8b-live] #battery { timeline-scope: --battery-t1; }
+[data-8b-live] #battery .ba__rig { view-timeline: --battery-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #battery .ba__cell, [data-8b-live] #battery .ba__segs > li, [data-8b-live] #battery .ba__times > li > .ba__tick, [data-8b-live] #battery .ba__last { animation-timeline: --battery-t1; animation-fill-mode: both; }
+[data-8b-live] #battery .ba__cell { animation-name: battery-div-ba-cell-translate; animation-range: cover 18vh cover calc(26.5306% + 2.6122vh); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); transform: none; }
+[data-8b-live] #battery .ba__segs > li { animation-name: battery-ol-ba-segs-li-backgroundcolor; animation-range: cover calc(30.6122% + 5.9184% * var(--i) + 0.2449vh - 3.4327vh * var(--i)) cover calc(35.7143% + 5.9184% * var(--i) - 2.7143vh - 3.4326vh * var(--i)); animation-timing-function: linear; }
+[data-8b-live] #battery .ba__times > li > .ba__tick { animation-name: battery-span-ba-tick-scale-2; animation-range: cover calc(30.6122% + 27.5511% * var(--i) + 0.2449vh - 15.9796vh * var(--i)) cover calc(38.7755% + 27.551% * var(--i) - 4.4898vh - 15.9796vh * var(--i)); animation-timing-function: linear; transform: none; }
+[data-8b-live] #battery .ba__times > li:first-of-type > .ba__tick { animation-name: battery-span-ba-tick-scale; }
+[data-8b-live] #battery .ba__last { animation-name: battery-span-ba-last-color; animation-range: cover calc(91.8367% - 35.2653vh) cover calc(100% - 40vh); animation-timing-function: linear; }
+@keyframes battery-div-ba-cell-translate { 0% { translate: 0px 40%; } 0.002% { translate: 0px 39.954%; } 100% { translate: 0px 0px; } }
+@keyframes battery-ol-ba-segs-li-backgroundcolor { 0% { background-color: var(--color-4); } 100% { background-color: var(--color-6); } }
+@keyframes battery-span-ba-tick-scale { 0% { scale: 0 1; } 0.002% { scale: 0.0013 1; } 99.998% { scale: 0.9988 1; } 100% { scale: 1; } }
+@keyframes battery-span-ba-tick-scale-2 { 0% { scale: 0 1; } 0.002% { scale: 0.0012 1; } 99.998% { scale: 0.9987 1; } 100% { scale: 1; } }
+@keyframes battery-span-ba-last-color { 0% { color: var(--color-3); } 100% { color: var(--color-6); } }
+}

@@ -1,0 +1,19 @@
+/* motion: from the HTML version's <style data-8b-part="motion"> block */
+@layer template.scenes {
+[data-8b-live] { --ease-power3-out: linear(0, 0.0963, 0.1855, 0.2679, 0.3439, 0.4138, 0.478, 0.5367, 0.5904, 0.6392, 0.6836, 0.7237, 0.7599, 0.7924, 0.8215, 0.8474, 0.8704, 0.8907, 0.9085, 0.924, 0.9375, 0.9491, 0.959, 0.9674, 0.9744, 0.9802, 0.985, 0.9888, 0.9919, 0.9943, 0.9961, 0.9974, 0.9984, 0.9991, 0.9995, 0.9998, 0.9999, 1, 1, 1, 1); }
+[data-8b-live] [data-8b-motion~="rise"] .line__in { animation-name: motion-rise-line-in-translate; animation-duration: 0.9s; animation-delay: calc(0s + 0.08s * var(--i)); animation-timing-function: var(--ease-power3-out); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-8b-live] [data-8b-motion~="rise"].is-in .line__in { animation-play-state: running; }
+[data-8b-live] [data-8b-motion~="dock"][data-8b-items=".m-text"] .m-text, [data-8b-live] [data-8b-motion~="dock"][data-8b-items=":scope > li"] > li, [data-8b-live] [data-8b-motion~="dock"][data-8b-items=".m-surface"] .m-surface { animation-name: motion-dock-m-text-m-text-translate, motion-dock-m-text-m-text-opacity; animation-duration: 0.7s; animation-timing-function: cubic-bezier(0.25, 1, 0.5, 1); }
+[data-8b-live] [data-8b-motion~="dock"][data-8b-items=".m-text"] .m-text { animation-delay: calc(0s + 0.08s * var(--i)); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-8b-live] [data-8b-motion~="dock"][data-8b-items=".m-text"].is-in .m-text { animation-play-state: running; }
+[data-8b-live] [data-8b-motion~="dock"][data-8b-items=":scope > li"] > li { animation-delay: calc(0s + 0.08s * var(--i)); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-8b-live] [data-8b-motion~="dock"][data-8b-items=":scope > li"].is-in > li { animation-play-state: running; }
+[data-8b-live] [data-8b-motion~="dock"][data-8b-items=".m-surface"] .m-surface { animation-delay: calc(0s + 0.08s * var(--i)); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-8b-live] [data-8b-motion~="dock"][data-8b-items=".m-surface"].is-in .m-surface { animation-play-state: running; }
+[data-8b-live] [data-8b-motion~="notch"] { animation-name: motion-notch; animation-duration: 1.15s; animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1); animation-fill-mode: backwards; animation-play-state: paused; }
+[data-8b-live] [data-8b-motion~="notch"].is-in { animation-play-state: running; }
+@keyframes motion-notch { from { clip-path: inset(0px 0px calc(100% - 72px) calc(100% - 72px) round 36px); } to { clip-path: inset(0px 0px 0px 0px round var(--radius-1)); } }
+@keyframes motion-rise-line-in-translate { 0% { translate: 0px calc(105% + 0.126em); } 100% { translate: 0px 0px; } }
+@keyframes motion-dock-m-text-m-text-translate { 0% { translate: -44px 0px; } 100% { translate: 0px 0px; } }
+@keyframes motion-dock-m-text-m-text-opacity { 0% { opacity: 0; } 100% { opacity: 1; } }
+}

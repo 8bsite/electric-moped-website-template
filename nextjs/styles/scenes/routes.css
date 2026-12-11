@@ -1,0 +1,22 @@
+/* scene:routes: from the HTML version's <style data-8b-part="scene:routes"> block */
+@layer template.scenes {
+  [data-8b-live] #routes .ro__stage { height: 300vh; height: 300svh; view-timeline: --routes-stage block; }
+  [data-8b-live] #routes .ro__sticky { position: sticky; top: 0; height: 100vh; height: 100svh; }
+  [data-8b-live] #routes .ro__route, [data-8b-live] #routes .ro__fill, [data-8b-live] #routes .ro__stop, [data-8b-live] #routes .ro__dot { animation-timeline: --routes-stage; animation-timing-function: linear; animation-fill-mode: both; }
+  [data-8b-live] #routes .ro__route { stroke-dasharray: var(--routes-length); animation-name: routes-draw; animation-range: contain 0% contain 100%; }
+  [data-8b-live] #routes .ro__fill { animation-name: routes-charge; animation-range: contain 0% contain 94%; }
+  [data-8b-live] #routes .ro__stop, [data-8b-live] #routes .ro__dot { animation-range: contain calc(var(--routes-at) * 100% - 1.5%) contain calc(var(--routes-at) * 100% + 1.5%); }
+  [data-8b-live] #routes .ro__stop { transform-box: fill-box; transform-origin: 50% 50%; animation-name: routes-stop; }
+  [data-8b-live] #routes .ro__dot { animation-name: routes-dot; }
+  @keyframes routes-draw { from { stroke-dashoffset: var(--routes-length); } to { stroke-dashoffset: 0px; } }
+  @keyframes routes-charge { from { clip-path: inset(0 0% 0 0 round var(--radius-2)); } }
+  @keyframes routes-stop { from { fill: var(--color-3); scale: 1; } to { fill: var(--color-6); scale: 1.35; } }
+  @keyframes routes-dot { from { scale: 0; } to { scale: 1; } }
+  @media (max-width: 860px) {
+    [data-8b-live] #routes .ro__sticky { align-content: center; gap: 18px; }
+    [data-8b-live] #routes .ro__text .m-text-4 { display: none; }
+    [data-8b-live] #routes .ro__charge { margin-top: 14px; }
+    [data-8b-live] #routes .ro__days { margin-top: 14px; }
+    [data-8b-live] #routes .ro__days li { padding: 6px 0; }
+  }
+}

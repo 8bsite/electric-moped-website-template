@@ -1,0 +1,21 @@
+/* scene:service: from the HTML version's <style data-8b-part="scene:service"> block */
+@layer template.scenes {
+@media (prefers-reduced-motion: no-preference) {
+  [data-8b-live] #service .se__stage { height: 320vh; height: 320svh; }
+  [data-8b-live] #service .se__sticky { position: sticky; top: 0; height: 100vh; height: 100svh; display: flex; align-items: center; padding-top: 0; overflow: hidden; }
+  [data-8b-live] #service .se__track { display: flex; gap: 16px; padding-inline: var(--space-2); }
+  [data-8b-live] #service .se__step { flex: none; width: min(34vw, 460px); height: min(72vh, 580px); }
+  [data-8b-live] #service .se__step--photo { width: min(62vw, 860px); }
+}
+@media (prefers-reduced-motion: no-preference) and (max-width: 860px) {
+  [data-8b-live] #service .se__step,[data-8b-live]  #service .se__step--photo { width: 84vw; height: min(70svh, 560px); min-height: 0; }
+}
+}
+@layer template.scenes {
+[data-8b-live] #service .se__stage { view-timeline: --service-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #service .se__track, [data-8b-live] #service .se__track > li:is(:nth-of-type(2), :nth-of-type(4)) > figure > img { animation-timeline: --service-t1; animation-range: cover 100vh cover calc(100% - 100vh); animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+[data-8b-live] #service .se__track { animation-name: service-ol-se-track-translate; }
+[data-8b-live] #service .se__track > li:is(:nth-of-type(2), :nth-of-type(4)) > figure > img { animation-name: service-li-se-step-img-translate; }
+@keyframes service-ol-se-track-translate { 0% { translate: 0px 0px; } 100% { translate: calc(-99.972% + 99.953vw) 0px; } }
+@keyframes service-li-se-step-img-translate { 0% { translate: 6% 0px; } 100% { translate: -6% 0px; } }
+}

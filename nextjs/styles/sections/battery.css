@@ -1,0 +1,29 @@
+/* section:battery: from the HTML version's <style data-8b-part="section:battery"> block */
+@layer template.sections {
+#battery { background: var(--color-4); color: var(--color-3); padding: var(--space-3) 0; overflow: clip; }
+#battery .ba__grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: clamp(40px, 6vw, 96px); align-items: center; }
+#battery .ba__last { display: block; color: var(--color-6); }
+#battery .ba__text .m-text-4 { margin-top: 26px; color: var(--color-7); max-width: 38ch; }
+#battery .ba__rig { position: relative; display: grid; gap: 28px; }
+#battery .ba__dock { position: relative; padding-bottom: 90px; }
+#battery .ba__cell { position: relative; z-index: 1; padding: 12px; border-radius: 30px; background: var(--color-8); }
+#battery .ba__handle { position: absolute; left: 50%; bottom: 100%; width: 34%; height: 46px; margin-left: -17%; border: 8px solid var(--color-8); border-bottom: 0; border-radius: 40px 40px 0 0; }
+#battery .ba__segs { display: grid; grid-template-columns: repeat(10, 1fr); gap: 8px; height: clamp(110px, 12vw, 160px); }
+#battery .ba__segs li { border-radius: 14px; background: var(--color-6); }
+#battery .ba__slot { position: absolute; z-index: 2; left: -4%; right: -4%; bottom: 0; height: 76px; display: flex; align-items: flex-end; padding: 0 22px 14px; border-radius: 22px 22px 0 0; background: var(--color-8); color: var(--color-7); }
+#battery .ba__times { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+#battery .ba__times li { position: relative; padding-top: 14px; border-top: 2px solid var(--color-8); }
+#battery .ba__tick { position: absolute; top: -2px; left: 0; right: 0; height: 2px; background: var(--color-6); transform-origin: 0 50%; }
+#battery .ba__times time { display: block; font-size: 22px; font-weight: 500; letter-spacing: -.02em; }
+#battery .ba__times p { color: var(--color-7); font-size: 15px; }
+@media (max-width: 860px) {
+  #battery .ba__grid { grid-template-columns: 1fr; }
+  #battery .ba__segs { gap: 5px; height: 96px; }
+  #battery .ba__segs li { border-radius: 9px; }
+  #battery .ba__cell { border-radius: 22px; padding: 8px; }
+  #battery .ba__handle { height: 34px; border-width: 6px; }
+  #battery .ba__times { grid-template-columns: 1fr; gap: 0; }
+  #battery .ba__times li { display: flex; gap: 14px; align-items: baseline; padding: 10px 0; }
+  #battery .ba__times time { font-size: 18px; min-width: 56px; }
+}
+}

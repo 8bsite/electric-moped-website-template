@@ -1,0 +1,4 @@
+/* scene:opening: from the HTML version's <style data-8b-part="scene:opening"> block */
+@layer template.scenes {
+  [data-8b-live] #opening .op__line, [data-8b-live] #opening .op__s2 > .op__meta, [data-8b-live] #opening .op__fact, [data-8b-live] #opening .op__photo-in { will-change: transform; }
+}

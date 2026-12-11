@@ -1,0 +1,18 @@
+/* section:details: from the HTML version's <style data-8b-part="section:details"> block */
+@layer template.sections {
+#details { padding: var(--space-3) 0 clamp(48px, 6vw, 96px); overflow-x: clip; }
+#details .de__head { display: grid; grid-template-columns: 1.2fr 1fr; gap: 20px 56px; align-items: end; }
+#details .de__head .m-text-4 { color: var(--color-5); max-width: 36ch; }
+#details .de__sticky { padding-top: clamp(32px, 4vw, 56px); }
+#details .de__strips { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+#details .de__strip { position: relative; display: grid; gap: 12px; align-content: start; }
+#details .de__strip figure { margin: 0; aspect-ratio: .78; border-radius: var(--radius-1); overflow: hidden; background: var(--color-2); }
+#details .de__strip img { width: 100%; height: 100%; object-fit: cover; }
+#details .de__cap { padding: 18px 20px 20px; display: grid; gap: 8px; }
+#details .de__cap .m-text { color: var(--color-5); }
+@media (max-width: 860px) {
+  #details .de__head { grid-template-columns: 1fr; }
+  #details .de__strips { grid-template-columns: 1fr; gap: 20px; }
+  #details .de__strip figure { aspect-ratio: 1.25; }
+}
+}

@@ -1,0 +1,25 @@
+/* section:nav: from the HTML version's <style data-8b-part="section:nav"> block */
+@layer template.sections {
+#nav { position: fixed; inset: 0 0 auto 0; z-index: 50; transition: transform .45s cubic-bezier(.6,0,.2,1); }
+#nav.is-hidden { transform: translateY(-110%); }
+#nav .nav__bar { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px; height: 76px; padding-inline: calc(var(--space-1) + 8px); background: var(--color-1); }
+#nav .nav__links { display: flex; gap: clamp(18px, 2.6vw, 40px); font-size: 15px; font-weight: 500; }
+#nav .nav__logo { display: inline-flex; align-items: center; gap: 10px; font-size: 26px; font-weight: 600; letter-spacing: -.04em; line-height: 1; }
+#nav .nav__logo svg { width: 34px; height: 34px; }
+#nav .nav__actions { display: flex; justify-content: flex-end; align-items: center; gap: 10px; }
+#nav .nav__menu { display: none; }
+#nav .nav__overlay { position: fixed; inset: 0; z-index: 60; background: var(--color-1); padding: 20px calc(var(--space-1) + 8px) 32px; display: flex; flex-direction: column; overflow-y: auto; }
+#nav .nav__overlay[hidden] { display: none; }
+#nav .nav__overlay-top { display: flex; justify-content: space-between; align-items: center; height: 36px; }
+#nav .nav__overlay ul { margin-top: 40px; display: grid; gap: 6px; }
+#nav .nav__overlay li a { font-size: 40px; font-weight: 500; letter-spacing: -.04em; line-height: 1.15; }
+#nav .nav__overlay .m-btn { margin-top: auto; align-self: flex-start; }
+@media (max-width: 860px) {
+  #nav .nav__bar { grid-template-columns: auto 1fr; height: 64px; }
+  #nav .nav__links, #nav .nav__call { display: none; }
+  #nav .nav__logo { font-size: 22px; }
+  #nav .nav__logo svg { width: 30px; height: 30px; }
+  #nav .nav__menu { display: grid; }
+  #nav .nav__actions .m-btn { min-height: 48px; padding: 4px 4px 4px 16px; gap: 10px; }
+}
+}

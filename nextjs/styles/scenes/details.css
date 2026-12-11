@@ -1,0 +1,9 @@
+/* scene:details: from the HTML version's <style data-8b-part="scene:details"> block */
+@layer template.scenes {
+  [data-8b-live] #details .de__stage { height: 280vh; height: 280svh; }
+  [data-8b-live] #details .de__sticky { position: sticky; top: 0; height: 100vh; height: 100svh; display: flex; flex-direction: column; justify-content: center; padding-top: 0; }
+  [data-8b-live] #details .de__strips { display: block; height: min(76vh, 660px); }
+  [data-8b-live] #details .de__strip { position: absolute; inset: 0; display: block; }
+  [data-8b-live] #details .de__strip figure { height: 100%; aspect-ratio: auto; border-radius: 0; background: transparent; }
+  [data-8b-live] #details .de__cap { position: absolute; left: 16px; bottom: 16px; width: min(380px, calc(100% - 32px)); }
+}

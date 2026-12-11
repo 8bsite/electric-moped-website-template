@@ -1,0 +1,26 @@
+/* section:service: from the HTML version's <style data-8b-part="section:service"> block */
+@layer template.sections {
+#service { padding: var(--space-3) 0 clamp(48px, 6vw, 96px); overflow-x: clip; }
+#service .se__head { display: grid; grid-template-columns: 1.2fr 1fr; gap: 20px 56px; align-items: end; }
+#service .se__head .m-text-4 { color: var(--color-5); max-width: 36ch; }
+#service .se__sticky { padding-top: clamp(32px, 4vw, 56px); }
+#service .se__track { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+#service .se__step { position: relative; display: flex; flex-direction: column; justify-content: flex-end; min-height: 420px; padding: 26px; border-radius: var(--radius-1); background: var(--color-3); }
+#service .se__step--photo { background: var(--color-2); }
+#service .se__step figure { position: absolute; inset: 0; margin: 0; overflow: hidden; border-radius: inherit; }
+#service .se__step figure img { position: absolute; top: 0; left: -8%; width: 116%; max-width: none; height: 100%; object-fit: cover; }
+#service .se__num { position: absolute; top: 0; left: 0; padding: 12px 22px 12px 18px; font-size: 28px; font-weight: 500; letter-spacing: -.03em; line-height: 1; }
+#service .se__text { position: relative; display: grid; gap: 10px; }
+#service .se__slots, #service .se__checks { position: relative; display: flex; flex-wrap: wrap; gap: 8px; margin: 64px 0 auto; max-width: 320px; }
+#service .se__slots .m-badge-2, #service .se__checks .m-badge-2 { background: var(--color-1); color: var(--color-4); padding: 9px 16px; font-size: 14px; }
+#service .se__slots .se__pick { background: var(--color-6); color: var(--color-3); }
+#service .se__checks .m-badge-2::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--color-6); }
+#service .se__text .m-text { color: var(--color-5); }
+#service .se__step--photo .se__text { padding: 20px 22px 22px; margin: 0 -10px -10px; border-radius: var(--radius-3); background: var(--color-3); }
+@media (max-width: 1100px) { #service .se__track { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 860px) {
+  #service .se__head { grid-template-columns: 1fr; }
+  #service .se__track { grid-template-columns: 1fr; }
+  #service .se__step { min-height: 340px; padding: 20px; }
+}
+}

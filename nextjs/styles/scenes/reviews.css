@@ -1,0 +1,8 @@
+/* scene:reviews: from the HTML version's <style data-8b-part="scene:reviews"> block */
+@layer template.scenes {
+[data-8b-live] #reviews .rv__grid { view-timeline: --reviews-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #reviews .rv__grid > li { animation-timeline: --reviews-t1; animation-range: cover calc(12vh - 0.9333vh * var(--i) + 3.3333% * var(--i)) cover calc(33.3333% + 3.3334% * var(--i) + 2.6667vh - 0.9334vh * var(--i)); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; transform: none; }
+@keyframes reviews-li-rv-card-translate { 0% { translate: var(--reviews-x, 0px) var(--reviews-y, 0px); } 100% { translate: 0px 0px; } }
+@keyframes reviews-li-rv-card-rotate { 0% { rotate: var(--reviews-li-rv-card-rotate-from, -7deg); } 100% { rotate: 0deg; } }
+[data-8b-live] #reviews .rv__grid > li { animation-name: reviews-li-rv-card-translate, reviews-li-rv-card-rotate; }
+}
