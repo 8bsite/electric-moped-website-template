@@ -14,7 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md, `previews
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
+- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference) and (scripting: enabled)` and `@supports (animation-timeline: view()) and (order: sibling-index())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - `style="--len:N"` = characters in that display line, spaces included: `Hear the city,` is 14, `not the engine.` is 15, `Arco.` is 5.
 - The two headline lines in the first screen and the footer wordmark use style="--len:N" (their character count) to fit the width: change N whenever you change the words.
 - The models motion is written in CSS for exactly three models (the rows #mo-uno, #mo-nero, #mo-argento and three thumbnails), and the routes motion pairs five stops with five day dots; the map labels are placed by percentage to match the SVG circles, so move a stop and its label together.
@@ -56,8 +56,8 @@ All demo text, never to be invented:
 - The nav links on desktop leave out Plans and Questions; they are reachable in the phone overlay and in the footer.
 - Four sticky sections (models, details, routes, service) hold the screen for about two screens of scrolling each; there are no rules for short landscape screens.
 - Counts are fixed in the CSS: three models (timed per model id and by :nth-of-type on the thumbnails), ten battery segments, three charging times, three close-ups, five days on the map and four service steps; another count needs new CSS rules.
-- Without scroll-driven animation support (Firefox today) the page shows its finished layout: the models, close-ups and service steps stand one under another or in a grid, the battery shows full and the map the whole route; only the opening load-in and the phone photo drift still play. With reduced motion on, nothing moves on its own; the top bar still hides on scroll down.
+- Without scroll-driven animation support (older browsers) the page shows its finished layout: the models, close-ups and service steps stand one under another or in a grid, the battery shows full and the map the whole route; only the opening load-in and the phone photo drift still play. With reduced motion on, nothing moves on its own; the top bar still hides on scroll down.
 - The same moped photo is used for the first screen, the thumbnail stack and the Uno row, so changing the first model means changing three images.
 
 ## Check
-375 and 1440 px, reduced motion on, a browser without scroll-driven animations (Firefox: the finished static layout), console clean; `data-8b-placeholder` and Arco left only in class names.
+375 and 1440 px, reduced motion on, a browser older than Chrome 138, Safari 26.2 or Firefox 159 (the finished static layout), console clean; `data-8b-placeholder` and Arco left only in class names.
